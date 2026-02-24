@@ -1,0 +1,1 @@
+{"name": "time-cli", "version": "0.1.0", "description": "CLI for world clock", "bin": {"time": "./time.js"}, "main": "time.js", "scripts": {"start": "node time.js"}, "keywords": ["time", "clock", "world", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
